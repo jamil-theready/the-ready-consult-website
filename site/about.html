@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://www.thereadyconsult.com/about"><title>About us | The Ready Consult</title><link rel="stylesheet" href="visuals.css"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="tour.css"><link rel="stylesheet" href="mobile.css"><script defer src="site.js"></script><script defer src="mobile.js"></script></head><body id="top" class="page-about">
+<a class="skip-main" href="#main">Skip to content</a>
+<header class="mast"><a class="four-brand" href="/" aria-label="The Ready Consult"><span class="four-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span>The Ready</span></a><button id="menu" aria-controls="navigation" aria-expanded="false">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="/how-it-works">How it works</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about" aria-current="page">About us</a><a href="/faq">FAQ</a><a href="/blog">Blog</a></nav><a class="book" href="https://wa.me/212617239155?text=Hi%20Jamil%2C%20I%E2%80%99d%20like%20to%20book%20a%20call%20about%20my%20business." aria-label="Book a call via WhatsApp" target="_blank" rel="noopener">Book a call</a></header>
+<main id="main" tabindex="-1"><div class="width founder">
+<h1>About The Ready Consult</h1>
+<section class="bio">
+<div class="founder-media team-panel">
+<h2 class="team-title">Your creative team</h2>
+<div class="signature">
+<div class="portrait media-slot">
+<div aria-hidden="true" class="initials">JG</div>
+<img src="work/jamil.jpg" alt="Jamil Gonzales">
+<label>Photo<input type="file" aria-label="Preview a photo of Jamil" accept="image/*"></label>
+</div>
+<div><h3>Jamil Gonzales</h3>Founder &amp; owner</div>
+</div>
+<div class="signature">
+<div class="portrait media-slot">
+<div aria-hidden="true" class="initials">CC</div>
+<img src="work/christina.jpg" alt="Christina Chatfield">
+<label>Photo<input type="file" aria-label="Preview a photo of Christina" accept="image/*"></label>
+</div>
+<div><h3>Christina Chatfield</h3>Associate</div>
+</div>
+</div>
+<div>
+<p>The Ready Consult started with a simple goal. Every small business should be able to afford a quality website that helps local customers find them.</p>
+<p>For many local businesses, showing up online is part of keeping the doors open. A neighborhood shop or independent contractor often competes with national chains for the same customers. We help local businesses get discovered, show what makes them different and make it easy for customers to reach them.</p>
+<p>We’re a close-knit team. We take the time to understand what you’ve built, what your customers love about it and where you want to go next. Then we bring that vision to life in a website that feels like your business, from the words on the page to the way customers book with you.</p>
+<a href="/services">See our work →</a>
+</div>
+</section>
+</div>
+<script>
+for(const box of document.querySelectorAll('.media-slot')){
+ const chooser=box.querySelector('input'),media=box.querySelector('img,video')
+ let url
+ media.addEventListener('error',()=>{chooser.parentElement.firstChild.data='Try another file'})
+ chooser.onchange=()=>{
+  const file=chooser.files[0]
+  if(!file)return
+  if(url)URL.revokeObjectURL(url)
+  url=URL.createObjectURL(file)
+  media.src=url
+  media.hidden=false
+  box.querySelector('.initials')?.remove()
+  chooser.parentElement.firstChild.data=media.tagName==='IMG'?'Photo':'Change preview'
+ }
+ if(media.hasAttribute('src')){
+  media.hidden=false
+  box.querySelector('.initials')?.remove()
+  chooser.parentElement.hidden=true
+ }
+}
+</script>
+<section class="closing" id="call"><h2>Tell us about your business.</h2><p>Book a call in English or Spanish. We’ll listen to what’s taking up your time and help you decide where to start.</p><a class="book" href="https://wa.me/212617239155?text=Hi%20Jamil%2C%20I%E2%80%99d%20like%20to%20book%20a%20call%20about%20my%20business." aria-label="Book a call via WhatsApp" target="_blank" rel="noopener">Book a call</a></section></main>
+<footer class="bottom"><a class="four-brand" href="/" aria-label="The Ready Consult"><span class="four-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span>The Ready</span></a><a href="/pricing">Compare plans</a><a href="mailto:jamil@thereadyconsult.com">Email us</a><a href="#top">Back to top ↑</a></footer></body></html>
