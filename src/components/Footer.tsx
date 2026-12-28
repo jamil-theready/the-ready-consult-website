@@ -14,17 +14,17 @@ export default function Footer() {
               Your website. Built in one day. Improved every month.
             </h2>
             <p className="text-gray-400 text-lg mt-2 max-w-md">
-              $103.30/month. No minimum term. Construction starts after confirmed onboarding.
+              Compare website, booking and advertising plans for your business.
             </p>
             <a
-              href="/#signup"
+              href="/pricing"
               className="cta-btn relative inline-flex items-center gap-2.5 text-foreground font-semibold text-[14px] px-8 py-3.5 hover:scale-[1.03] active:scale-[0.97] transition-all duration-200 overflow-hidden mt-6 rounded-[12px]"
             >
               <span className="absolute inset-0 cta-shimmer" />
               <svg className="w-4.5 h-4.5 relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
               </svg>
-              <span className="relative z-10">Get my website</span>
+              <span className="relative z-10">Compare plans</span>
             </a>
           </div>
 
@@ -72,7 +72,7 @@ export default function Footer() {
               <p className="text-[12px] font-semibold text-navy mb-4">Services</p>
               <div className="space-y-3">
                 {["Websites", "Monthly SEO", "Hosting", "Lead alerts", "Dashboard"].map((l) => (
-                  <a key={l} href="/#website" className="block text-[12px] text-gray-500 hover:text-navy transition-colors">{l}</a>
+                  <a key={l} href="/services" className="block text-[12px] text-gray-500 hover:text-navy transition-colors">{l}</a>
                 ))}
               </div>
             </div>
@@ -80,10 +80,10 @@ export default function Footer() {
               <p className="text-[12px] font-semibold text-navy mb-4">Company</p>
               <div className="space-y-3">
                 {[
-                  { l: "Pricing", h: "/#pricing" },
-                  { l: "Process", h: "/#business" },
+                  { l: "Pricing", h: "/pricing" },
+                  { l: "Process", h: "/how-it-works" },
                   { l: "Work", h: "/work" },
-                  { l: "Get started", h: "/#signup" },
+                  { l: "About us", h: "/about" },
                   { l: "FAQ", h: "/faq" },
                 ].map((i) => (
                   <a key={i.l} href={i.h} className="block text-[12px] text-gray-500 hover:text-navy transition-colors">{i.l}</a>
@@ -94,7 +94,7 @@ export default function Footer() {
               <p className="text-[12px] font-semibold text-navy mb-4">Connect</p>
               <div className="space-y-3">
                 <a href="mailto:jamil@thereadyconsult.com" className="block text-[12px] text-gray-500 hover:text-navy transition-colors">Email</a>
-                <a href="/#signup" className="block text-[12px] text-gray-500 hover:text-navy transition-colors">Get started</a>
+                <a href="/pricing" className="block text-[12px] text-gray-500 hover:text-navy transition-colors">Get started</a>
               </div>
             </div>
           </div>
